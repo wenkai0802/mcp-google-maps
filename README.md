@@ -53,7 +53,7 @@ To attach this to an MCP client, you need to configure the client to run this No
     "google-maps": {
       "command": "node",
       "args": [
-        "c:/Users/WenKaiONG/BIPO-Learning/MCP Servers/MCP Google route/index.js"
+        "c:/<Your Path to the project>/index.js"
       ],
       "env": {
         "GOOGLE_MAPS_API_KEY": "your_api_key_here"
@@ -77,3 +77,4 @@ The server currently provides the following tools to the AI:
         *   `origins` (list of strings) - Starting locations.
         *   `destinations` (list of strings) - Ending locations.
         *   `mode` (string, optional) - Travel mode (`driving`, `walking`, `bicycling`, or `transit`). Default is `driving`.
+
