@@ -1,0 +1,14 @@
+{
+  "name": "google-maps-mcp",
+  "version": "1.0.0",
+  "description": "Google Maps MCP Server",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@googlemaps/google-maps-services-js": "^3.4.0",
+    "@modelcontextprotocol/sdk": "^0.6.0"
+  }
+}
